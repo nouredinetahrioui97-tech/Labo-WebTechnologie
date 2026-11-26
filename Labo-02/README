@@ -1,0 +1,57 @@
+# Labo 2 - Selectors, Cascade en de Eerste Nabouw
+Naam: Nouredine Tahrioui
+
+## Oefening 2: Selectors lezen (Reflectie)
+Betekenis van de 5 selectors die onderaan stijl.css staan:
+
+1. nav ul li a: Selecteert elke link (a) die zich bevindt binnen een list-item (li) van een ongenummerde lijst (ul) die binnen een navigatie-element (nav) staat.
+2. article > p: Selecteert elke paragraaf (p) die een direct kind (child) is van een article. Paragrafen die dieper genest zitten, worden niet geraakt.
+3. h1 + p: Selecteert de eerste paragraaf (p) die onmiddellijk volgt op een h1-kop op hetzelfde niveau (adjacent sibling).
+4. input[type="text"]: Selecteert elk invoerveld (input) dat specifiek het attribuut type="text" heeft.
+5. ul li:nth-child(odd): Selecteert elk oneven list-item (li) (de 1e, 3e, 5e, etc.) binnen een ongenummerde lijst (ul).
+
+## Oefening 3: Cascade Voorspellingen
+Vul deze tabel in op basis van de 10 code-cases in je lokale bestanden vóórdat je de pagina in Live Server start. Vul na het bekijken in de browser de laatste twee kolommen aan.
+
+| Vraag | Voorspelde Kleur | Welke trede beslist? | Zat je fout? + Wat was de reden? |
+-------------------------------------------------------------------------------------------------
+| Vraag 1 | | | |
+| Vraag 2 | | | |
+| Vraag 3 | | | |
+| Vraag 4 | | | |
+| Vraag 5 | | | |
+| Vraag 6 | | | |
+| Vraag 7 | | | |
+| Vraag 8 | | | |
+| Vraag 9 | | | |
+| Vraag 10 | | | |
+-------------------------------------------------------------------------------------------------
+
+Reflectie Cascade: Bij sommige vragen zat ik fout voornamelijk omdat ik er vanuit ging dat de class werkelijk bestond zonder het na te checken. Nadat ik dit had nagechecked zag ik uiteindelijk dat het niet bestond.
+
+## Oefening 4: De Nabouw (Reflectie)
+Beantwoord deze vragen nadat je de CSS-nabouw hebt afgerond:
+
+- Welke selector koos je voor de links in de navigatie, en waarom geen class?
+  Ik koos "nav a" of "a", voornamelijk omdat er in "a" links in worden gezet. Geen class omdat die overbodig zijn in deze situatie. Als je een "a" hebt in een nav of in een andere class, kan je hem makkelijk terug vinden door zijn children op te zoeken.
+  
+- Welke regel kostte je het meeste tijd, en wat was uiteindelijk de oorzaak?
+  Dit was om de kleur te veranderen van de "praktisch" en "bonen", voornamelijk omdat ik de children terug moest vinden. Ik heb gebruik gemaakt van "nth-child" en heb alle "p"s geteld, en voor de laatste heb ik als selector "strong" gebruikt. Omdat dit toch maar het enigste child was van p binnenin "praktisch".
+
+## Oefening 6: Je Site (Reflectie)
+Beantwoord deze vragen nadat je de stylesheet aan je persoonlijke site hebt gekoppeld:
+
+- Welke drie waarden staan er in je tokenblok op :root en waarom juist die?
+  In het tokenblok staan custom properties (variabelen) voor de hoofdkleuren (papier en inkt), de basissubkleur en de standaard lettergrootte. Deze zijn gekozen omdat ze de visuele identiteit van de website bepalen en op bijna elk element worden toegepast via overerving op de body.
+  
+- Wat verandert er in je site als je één token (variabele) wijzigt?
+  Dan zal elke pagina of elk element dat via de var() functie met dat token in overeenstemming komt direct en centraal overal gewijzigd worden, zonder dat je elke CSS-regel apart hoeft aan te passen.
+
+## Thuisopdracht: AI Code Review (Minstens 5 bevindingen)
+Beoordeel de door AI gegenereerde CSS-code voor de nabouw aan de hand van hoofdstuk 2 uit de syllabus (zoek naar pixel-soep, overspecifieke selectors, !important, letterlijke waarden i.p.v. tokens, geneste spelling, etc.):
+1. Bevinding 1: Pixel-soep gedetecteerd. De AI gebruikt vaste px-waarden voor lettergrootte en marges in plaats van de verplichte relatieve rem-maten uit de ontwerprichtlijnen (2.8,
+F2.9).
+2. Bevinding 2: Gebruik van !important gedetecteerd. De AI dwingt hiermee prioriteit af om css-botsingen op te lossen in plaats van de natuurlijke cascade en specificiteitsregels correct toe te passen (F2.6).
+3. Bevinding 3: Overspecifieke selectors gebruikt. De AI schrijft selectors zoals "body main div.content article p" in plaats van kortere, efficiënte structurele selectors zoals "article p" (Sectie F2.7).
+4. Bevinding 4: Hardcoded kleurwaarden toegepast. De AI gebruikt letterlijke hex-kleuren zoals #b5451b direct in de regels in plaats van de gedefinieerde variabelen uit het root tokenblok aan te roepen via var() (F2.10).
+5. Bevinding 5: Foutieve nesting-syntax gebruikt. De AI probeert elementen binnen elkaar te nesten zoals in SASS/SCSS, wat native CSS-fouten oplevert als de browser de nesting-specificatie nog niet volledig ondersteunt of verkeerd interpreteert (F1.10).

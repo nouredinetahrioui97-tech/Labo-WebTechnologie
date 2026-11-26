@@ -1,0 +1,67 @@
+/* stijl.css - labo 3, kleuren (reset.css is linked before this file) */
+
+/* === tokens === */
+:root {
+    --tomato: rgb(255,99,71);
+    --orangered: rgb(255,69,0);
+    --coral: rgb(255,127,80);
+    --lightsalmon: rgb(255,160,122);
+    --darkorange: rgb(255,140,0);
+    --textColor: white;
+}
+
+/* === your rules === */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 0.25rem;
+    font-size: 0.6rem;
+}
+
+li {
+    list-style-type: none;
+    padding-left: 0; 
+    margin: 0;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+ul {
+    padding-left: 0;
+    margin: 0;
+    width: 100%;
+    height: 700px;
+}
+
+li h2{
+    color: var(--textColor);
+    margin-bottom: 1rem;
+}
+
+li p {
+    color: var(--textColor);
+}
+
+
+.tomato {
+    background-color: var(--tomato);
+}
+
+.orangered {
+    background-color: var(--orangered);
+}
+
+.coral {
+    background-color: var(--coral);
+}
+
+.lightsalmon {
+    background-color: var(--lightsalmon);
+}
+
+.darkorange {
+    background-color: var(--darkorange);
+}
